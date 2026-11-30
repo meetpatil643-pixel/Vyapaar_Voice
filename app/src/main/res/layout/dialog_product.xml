@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp">
+        <EditText
+            android:id="@+id/prod_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Product name"
+            android:inputType="textCapWords"
+            android:maxLines="1" />
+        <AutoCompleteTextView
+            android:id="@+id/prod_unit_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Unit (kg, litre, piece...)"
+            android:inputType="text"
+            android:maxLines="1" />
+        <EditText
+            android:id="@+id/prod_qty_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Quantity in stock"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+        <EditText
+            android:id="@+id/prod_buy_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Buying price per unit (rupees)"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+        <EditText
+            android:id="@+id/prod_sell_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Selling price per unit (rupees)"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+        <EditText
+            android:id="@+id/prod_low_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Low-stock alert at quantity"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+        <TextView
+            android:id="@+id/prod_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/danger"
+            android:textSize="13sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

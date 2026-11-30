@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+    <EditText
+        android:id="@+id/party_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/name_hint"
+        android:inputType="textPersonName|textCapWords"
+        android:maxLines="1" />
+    <EditText
+        android:id="@+id/party_phone_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/phone_hint"
+        android:inputType="phone"
+        android:maxLines="1" />
+    <TextView
+        android:id="@+id/party_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/danger"
+        android:textSize="13sp"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VyapaarVoice</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_more">More</string>
+    <string name="today_sales">Today\'s sales</string>
+    <string name="today_expenses">Today\'s expenses</string>
+    <string name="customer_outstanding">Customers owe you</string>
+    <string name="txn_count_today">Transactions today</string>
+    <string name="record_voice">Record by voice</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="low_stock">Low stock</string>
+    <string name="recent_transactions">Recent transactions</string>
+    <string name="view_all">View all</string>
+    <string name="cash_sale">Cash sale</string>
+    <string name="credit_sale">Credit sale</string>
+    <string name="payment_received">Payment received</string>
+    <string name="expense">Expense</string>
+    <string name="supplier_purchase">Purchase on credit</string>
+    <string name="supplier_payment">Supplier payment</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm">Confirm</string>
+    <string name="review">Review transaction</string>
+    <string name="listen_again">Listen again</string>
+    <string name="amount_hint">Amount (rupees)</string>
+    <string name="note_hint">Note (optional)</string>
+    <string name="name_hint">Name</string>
+    <string name="phone_hint">Phone (optional)</string>
+    <string name="no_data">Nothing here yet</string>
+</resources>
